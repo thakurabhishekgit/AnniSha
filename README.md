@@ -15,7 +15,18 @@ An animated anniversary website built with Next.js 16, React 19, Tailwind CSS 4,
 9. **Wishes**: two marquee rows of messages.
 10. **Let's Celebrate**: a cake with one candle per year. Blow them out with a button or for real into the microphone for fireworks.
 
-## Customise: edit only `src/config/site.ts`
+## Edit online at `/edit`
+
+Open `https://<your-site>/edit`, enter the password, change anything and press **Save & publish**. The change is committed to `src/config/site.json` on GitHub, and Vercel rebuilds the site within about a minute.
+
+One-time setup in Vercel → Settings → Environment Variables (then redeploy):
+
+| Name | Value |
+| --- | --- |
+| `EDIT_PASSWORD` | any strong password for the editor |
+| `GITHUB_TOKEN` | a GitHub fine-grained token with **Contents: Read and write** on this repo only |
+
+## Customise by hand: `src/config/site.json`
 
 - Names: `dad`, `mom`, `kids`. The wedding date is `weddingDate`.
 - Tokens like `{mom}`, `{dad}`, `{kids}`, `{years}` and `{ordinal}` work in every text field.

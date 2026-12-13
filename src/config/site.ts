@@ -15,11 +15,11 @@
    ===================================================================== */
 
 export const site = {
-  dad: { name: "Dad's Name", call: "Papa" },
-  mom: { name: "Mom's Name", call: "Mummy" },
+  dad: { name: "Ravi Krishna", call: "Papa" },
+  mom: { name: "Sirisha", call: "Mummy" },
   kids: ["Cherry", "Bunny"],
 
-  weddingDate: "2003-12-15", // YYYY-MM-DD ← set the real date
+  weddingDate: "2003-12-16", // YYYY-MM-DD ← set the real date
   anniversaryNumber: 23 as number | null, // null = auto (this year − wedding year)
 
   pageTitle: "Happy {ordinal} Anniversary, {dad} & {mom} ❤",

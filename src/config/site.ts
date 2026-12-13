@@ -112,7 +112,7 @@ export const site = {
   },
 
   wishes: [
-    { from: "{Cherry and Bunny}", message: "You two are our forever role models. Happy anniversary!" },
+    { from: "{kids}", message: "You two are our forever role models. Happy anniversary!" },
     { from: "Family", message: "Wishing you a lifetime of love and happiness together." },
     { from: "Friends", message: "{years} years and still the cutest couple we know!" },
     { from: "Everyone", message: "May your bond keep growing stronger with every year." },
@@ -123,5 +123,5 @@ export const site = {
     closing: "Happy {ordinal} Anniversary, {dad} & {mom}!",
   },
 
-  footer: "Made with ♥ by {Cherry and Bunny}",
+  footer: "Made with ♥ by {kids}",
 };

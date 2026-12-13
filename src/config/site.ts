@@ -1,58 +1,61 @@
 /* =====================================================================
    ✨ EDIT EVERYTHING HERE — this is the only file you need to change ✨
 
-   Tokens you can use inside ANY text below (they are replaced everywhere):
-     {dad} {mom}           → what you call them (e.g. Papa, Mummy)
+   Tokens usable inside ANY text below (replaced everywhere on the site):
+     {dad} {mom}           → what you call them (Papa, Mummy)
      {dadName} {momName}   → their real names
-     {kids}                → all kids' names joined ("A, B & C")
-     {years} {ordinal}     → 23 / 23rd   (auto-calculated from weddingDate)
-     {date} {weddingYear} {thisYear}
+     {kids}                → all kids' names ("A, B & C")
+     {years} {ordinal}     → 23 / 23rd
+     {date} {weddingYear}
 
    Photos: paste Google Drive share links like
      https://drive.google.com/file/d/FILE_ID/view?usp=sharing
    (Drive → Share → General access → "Anyone with the link" → Viewer)
-   Local files also work, e.g. "assets/photos/1.jpg".
+   Files in /public also work, e.g. "/photos/1.jpg".
    ===================================================================== */
 
-window.CONFIG = {
+export const site = {
   dad: { name: "Dad's Name", call: "Papa" },
   mom: { name: "Mom's Name", call: "Mummy" },
-  kids: ["Abhishek"],
+  kids: ["Cherry", "Bunny"],
 
-  weddingDate: "2003-12-15", // YYYY-MM-DD  ← set the real wedding date
-  anniversaryNumber: null, // null = auto (this year − wedding year). Or force e.g. 23
+  weddingDate: "2003-12-15", // YYYY-MM-DD ← set the real date
+  anniversaryNumber: 23 as number | null, // null = auto (this year − wedding year)
 
   pageTitle: "Happy {ordinal} Anniversary, {dad} & {mom} ❤",
   shareText: "Celebrating {years} beautiful years of {dad} & {mom} 💖",
 
-  gate: {
+  intro: {
     show: true,
     letter: "For the most\nbeautiful couple\nwe know",
     title: "A little surprise for {mom} & {dad}…",
-    button: "Open with love 💌",
+    button: "Open with love",
   },
 
-  // Best: put an mp3 at assets/music.mp3. Drive audio links work only sometimes.
-  // Set to "" to hide the music button.
-  music: "assets/music.mp3",
+  // Put an mp3 in /public (e.g. public/music.mp3). Set "" to hide the player.
+  music: "/music.mp3",
+
+  hero: {
+    tagline: "Years of Love, Laughter & Togetherness",
+    ringText: "{years} YEARS OF LOVE • FOREVER & ALWAYS • ",
+  },
 
   thenAndNow: {
-    then: "", // wedding photo link
-    now: "", // recent photo link (same pose = extra magic)
+    then: "", // wedding photo
+    now: "", // recent photo (same pose = extra magic)
     thenLabel: "{weddingYear}",
-    nowLabel: "{thisYear}",
+    nowLabel: "Today",
   },
 
   timeline: [
     { year: "{weddingYear}", icon: "💍", title: "The Wedding Day", text: "Two hearts, one promise — and the beginning of our whole world." },
     { year: "20XX", icon: "🏡", title: "Our First Home", text: "Small rooms, big dreams, and a lot of chai." },
-    { year: "20XX", icon: "👶", title: "The Family Grew", text: "And then came {kids} — the chaos you happily signed up for." },
+    { year: "20XX", icon: "👶", title: "The Family Grew", text: "And then came {kids} — the beautiful chaos you signed up for." },
     { year: "20XX", icon: "🌏", title: "Adventures Together", text: "Road trips, festivals, late-night talks and countless memories." },
     { year: "20XX", icon: "🌱", title: "Building Dreams", text: "Through every high and every storm, always side by side." },
-    { year: "{thisYear}", icon: "✨", title: "{ordinal} Anniversary", text: "{years} years later, still choosing each other every single day." },
+    { year: "Today", icon: "✨", title: "{ordinal} Anniversary", text: "{years} years later, still choosing each other every single day." },
   ],
 
-  // 10–15 memories. caption is shown on the polaroid and in the full-screen view.
   photos: [
     { link: "", caption: "Where it all began" },
     { link: "", caption: "The wedding day" },
@@ -109,15 +112,16 @@ window.CONFIG = {
   },
 
   wishes: [
-    { from: "{kids}", message: "You two are our forever role models. Happy anniversary!" },
+    { from: "{Cherry and Bunny}", message: "You two are our forever role models. Happy anniversary!" },
     { from: "Family", message: "Wishing you a lifetime of love and happiness together." },
     { from: "Friends", message: "{years} years and still the cutest couple we know!" },
+    { from: "Everyone", message: "May your bond keep growing stronger with every year." },
   ],
 
   finale: {
-    button: "Make a wish & blow the candles 🌬️",
-    message: "May your love keep growing brighter with every passing year. Happy {ordinal} Anniversary, {dad} & {mom}! 💖",
+    message: "May your love keep growing brighter with every passing year.",
+    closing: "Happy {ordinal} Anniversary, {dad} & {mom}!",
   },
 
-  footer: "Made with ♥ by {kids}",
+  footer: "Made with ♥ by {Cherry and Bunny}",
 };

@@ -1,7 +1,7 @@
 {
   "dad": {
     "name": "Ravi Krishna",
-    "call": "dadyyy"
+    "call": "Dadyyy"
   },
   "mom": {
     "name": "Sirisha",
@@ -9,9 +9,9 @@
   },
   "kids": [
     "Cherry",
-    "Dunny"
+    "Bunny"
   ],
-  "weddingDate": "2003-12-16",
+  "weddingDate": "2003-12-14",
   "anniversaryNumber": 23,
   "pageTitle": "Happy {ordinal} Anniversary, {dad} & {mom} ❤",
   "shareText": "Celebrating {years} beautiful years of {dad} & {mom} 💖",

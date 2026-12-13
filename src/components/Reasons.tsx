@@ -73,8 +73,8 @@ export function Reasons() {
 
   const allOpen = flipped.size === reasons.length;
   const toggleAll = () => {
-    const all = new Set(reasons.map((_, i) => i));
-    setFlipped(allOpen ? new Set() : all);
+    const all = new Set<number>(reasons.map((_, i) => i));
+    setFlipped(allOpen ? new Set<number>() : all);
     setSeen(all);
   };
 

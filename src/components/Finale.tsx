@@ -112,7 +112,7 @@ export function Finale() {
               >
                 {closing.split(" ").map((word, w) => (
                   <span key={w} className="inline-block whitespace-nowrap">
-                    {Array.from(word).map((ch, i) => (
+                    {word.split("").map((ch, i) => (
                       <motion.span
                         key={i}
                         className="inline-block"
